@@ -17,7 +17,7 @@ export default function SneakerModel() {
 
   return (
     <group ref={group} position={[0, 0, 0]}>
-      <primitive object={scene} scale={1} />
+      <primitive object={scene} scale={0.15} />
     </group>
   );
 }

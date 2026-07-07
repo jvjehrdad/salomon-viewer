@@ -7,7 +7,7 @@ import SneakerModel from "./SneakerModel";
 export default function Scene() {
   return (
     <Canvas
-      camera={{ position: [0, 1, 4], fov: 45 }}
+      camera={{ position: [0, 1.5, 12], fov: 45 }}
       style={{ background: "#1a1a1a" }}
       gl={{ antialias: true }}
     >
@@ -18,9 +18,9 @@ export default function Scene() {
       <SneakerModel />
 
       <ContactShadows
-        position={[0, -0.5, 0]}
+        position={[0, -0.3, 0]}
         opacity={0.6}
-        scale={10}
+        scale={5}
         blur={2}
         far={4}
       />
@@ -28,8 +28,8 @@ export default function Scene() {
       <Environment preset="studio" />
       <OrbitControls
         enablePan={false}
-        minDistance={2}
-        maxDistance={8}
+        minDistance={5}
+        maxDistance={25}
         minPolarAngle={0.3}
         maxPolarAngle={Math.PI / 1.8}
       />
